@@ -152,7 +152,7 @@ async def start_tool(data):
 
 async def main():
     os.system('cls' if os.name == 'nt' else 'clear')
-    print(Fore.MAGENTA + Style.BRIGHT + "    ---- KahootTool by Ghost0Dev ----\n")
+    print(Fore.MAGENTA + Style.BRIGHT + "    ---- KahootTool by NginxCat ----\n")
     
     print(f"{Fore.WHITE}[1] {Fore.CYAN}Flooder Mode")
     print(f"{Fore.WHITE}[2] {Fore.CYAN}Alone Mode")
